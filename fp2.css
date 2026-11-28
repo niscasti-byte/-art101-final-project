@@ -1,0 +1,147 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background: rgb(53, 93, 139);
+    max-width: 840px;
+    margin-left: auto;
+    margin-right: auto;
+    background-image: url("images (1).jpg") 
+    
+}
+
+h1 {
+    color: beige;
+}
+
+p {
+    line-height: 1.5;
+}
+
+button {
+    border: .5px solid #888;
+    background: #3aad43;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    border: 3px solid #10f723;
+    background: #3aad43;
+    font: inherit;
+    cursor: pointer;
+    transition: .3s;
+    rotate: 4deg;
+}
+
+img {
+    border: 3px solid #2b118a;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#result {
+    margin-top: 24px;
+    min-height: 48px;
+    padding: 16px;
+    border: 1px solid #b8b2b2;
+    background: #f7f7f5;
+    border-radius: 30px;
+}
+
+#continents {
+    display: inline-block;
+    position: relative;
+    min-height: 1024px;
+    max-height: 1024px;
+    max-width: 840px;
+}
+
+.continents div {
+    margin-left: 10px;
+}
+
+.continents img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    min-height: 414px;
+    min-width: 840;
+    max-width: 840px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 20px;
+}
+
+.continents button {
+    place-items: center;
+    position: absolute;
+    border-radius: 7px;
+}
+
+#asia {
+    top: 230px;
+    left: calc(50% + 200px);
+
+}
+
+#europe {
+    top: 160px;
+    left: calc(50% + 10px);
+
+}
+
+#North-america {
+    top: 190px;
+    left: calc(50% - 280px);
+
+}
+
+#South-america {
+    top: 310px;
+    left: calc(50% - 180px);
+
+}
+
+#austrlia {
+    top: 330px;
+    left: calc(50% + 280px);
+
+}
+
+#Africa {
+    top: 260px;
+    left: 48%;
+
+}
+
+#Antarctica {
+    top: 475px;
+    left: 50%;
+
+}
+
+
+
+.controls {
+    position: relative;
+    ;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+input {
+    box-sizing: border-box;
+    width: 160px;
+    max-width: 100%;
+    padding: 10px;
+    border: 1px solid #888;
+    font: inherit;
+}
