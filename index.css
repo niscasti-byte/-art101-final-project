@@ -1,0 +1,11 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background: rgb(53, 93, 139);
+    max-width: 840px;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+h1 {color:whitesmoke; align-items: center; }
+a{color:whitesmoke;}
